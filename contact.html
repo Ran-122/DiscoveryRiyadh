@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="stylesheet" href="style.css">
+<style>
+
+.form-card {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 50px;
+    margin-left:400px;
+    margin-top:99px;
+    border-radius: 15px;
+       width: 400px;
+}
+
+.input-field {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+       font-size: 14px;
+    color: black;
+}
+.send-btn {
+    background-color: lightblue;
+       color: white;
+    border: none;
+    padding: 12px 35px;
+    border-radius: 25px;
+       font-size: 16px;
+    cursor: pointer;
+}
+
+.send-btn:hover{
+    background-color: #3BACEC ;
+}
+@media (max-width: 600px) {
+    .form-card{
+        width: 60%;
+        margin: 60px; 
+    }
+</style>
+</head>
+<body>
+
+<nav class="main-nav">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="landmarks.html">landmarks</a></li>
+	<li><a href="about.html">About</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+</nav>
+<div class="contact-container">
+    <div class="form-card">
+        <form>
+            <input type="text" 
+                   placeholder="Name" 
+                   class="input-field" 
+                   pattern="[A-Za-z\s]+" 
+                   title="Please enter letters only" 
+                   required>
+
+            <input type="email" 
+                   placeholder="Email" 
+                   class="input-field" 
+                   pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" 
+                   title="Please enter a valid email (e.g. name@mail.com)" 
+                   required>
+
+	    <input type="tel" 
+                   placeholder="Phone: 05xxxxxxxx" 
+                   class="input-field" 
+                   pattern="05[0-9]{8}" 
+                   title="Phone number must start with 05 and be 10 digits long" 
+                   required>
+
+            <button type="submit" class="send-btn">Send</button>
+        </form>
+    </div> 
+</div>
+        </form>
+    </div> 
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

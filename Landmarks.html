@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="stylesheet" href="style.css">
+<style>
+
+.landmarks-section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.section-title {
+    margin-bottom: 30px;
+    font-size: 2rem;
+    color: #333;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+
+.landmark-card {
+    width: 300px;
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.landmark-card:hover {
+    transform: translateY(-10px);
+}
+
+.landmark-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+    text-align: left; 
+}
+
+.card-content h3 {
+    color: #444;
+}
+
+.card-content p {
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+
+.btn-more {
+    text-decoration: none;
+    background-color: #f0a0a0;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 0.85rem;
+}
+
+.btn-more:hover {
+    background-color: black;
+}
+</style>
+</head>
+<body>
+<nav class="main-nav">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="landmarks.html" class="active">landmarks</a></li>
+	<li><a href="about.html">About</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+
+
+<section class="landmarks-section">
+    <h2 class="section-title">The most prominent landmarks of Riyadh</h2>
+    
+    <div class="cards-container">
+        <div class="landmark-card">
+            <img src="image/kingdom_tower.jpg" alt="Kingdom Centre">
+            <div class="card-content">
+                <h3>Kingdom Centre</h3>
+                <p>One of the most prominent landmarks of the capital, it is distinguished by its stunning view 		and the famous observation bridge.</p>
+                <a href="https://en.wikipedia.org/wiki/Kingdom_Centre" class="btn-more">More</a>
+            </div>
+        </div>
+
+        <div class="landmark-card">
+            <img src="image/diriyah.jpg" alt="At-Turaif District">
+            <div class="card-content">
+                <h3>At-Turaif District</h3>
+                <p>A site registered with UNESCO, embodying the historical and cultural depth of the Kingdom It 			stands as the birthplace of the first Saudi state and a symbol of the rich Najdi architectural. 		</p>
+                <a href="https://en.wikipedia.org/wiki/At-Turaif_District" class="btn-more"> More</a>
+            </div>
+        </div>
+
+        <div class="landmark-card">
+            <img src="image/kafd.jpg" alt="KAFD">
+            <div class="card-content">
+                <h3>KAFD</h3>
+                <p>اThe global financial center in the heart of Riyadh, a modern architectural icon It represents 		the Kingdom’s vision for a diversified and dynamic economy, bringing together leading.
+		</p>
+                <a href="https://en.wikipedia.org/wiki/King_Abdullah_Financial_District" class="btn-more">More</a>
+            </div>
+        </div>
+	<div class="landmark-card">
+            <img src="image/masmak.jpg" alt="Al Masmak Palace">
+            <div class="card-content">
+                <h3>Al Masmak Palace</h3>
+                <p>A historic mud fort located in the heart of Riyadh, and it stands as a witness to the story of 		the unification of the Kingdom of Saudi Arabia.</p>
+                <a href="https://en.wikipedia.org/wiki/Al_Masmak_Palace" class="btn-more">More</a>
+            </div>
+        </div>
+
+        <div class="landmark-card">
+            <img src="image/majdoul_tower.jpg" alt="King Abdulaziz Center for World Culture">
+            <div class="card-content">
+                <h3>Al-Majdoul Tower</h3>
+                <p>A unique architectural icon in the sky of Riyadh, distinguished by its twisted design that 			makes it one of the most distinctive and eye-catching buildings.</p>
+                <a href="https://en.wikipedia.org/wiki/Al-Majdoul_Tower" class="btn-more">More</a>
+            </div>
+        </div>
+
+        <div class="landmark-card">
+            <img src="image/hanifa_valley.jpg" alt="Wadi Hanifa">
+            <div class="card-content">
+                <h3>Wadi Hanifa</h3>
+                <p>A natural park that stretches for long distances, ideal for family picnics and enjoying the 			peaceful atmosphere away from the hustle and bustle of the city.</p>
+                <a href="https://en.wikipedia.org/wiki/Wadi_Hanifa" class="btn-more">More</a>
+            </div>
+        </div>
+    </div>
+</section>
+</body>
+</html>
